@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Svea CAD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- STARTSIDA -->
+<div class="card" id="start">
+  <h1>Svea Design Studio</h1>
+  <button onclick="showLogin()">Logga in</button>
+</div>
+
+<!-- LOGIN -->
+<div class="card hidden" id="login">
+  <h2>Logga in</h2>
+  <input id="loginUser" placeholder="Användarnamn">
+  <input id="loginPass" type="password" placeholder="Lösenord">
+  <button onclick="login()">Logga in</button>
+</div>
+
+<!-- ADMIN -->
+<div class="card hidden" id="admin">
+  <h2>Adminpanel</h2>
+  <h3>Skapa konto</h3>
+  <input id="newUser" placeholder="Användarnamn">
+  <input id="newPass" placeholder="Lösenord">
+  <select id="newRole">
+    <option value="polis">Polis</option>
+    <option value="medborgare">Medborgare</option>
+  </select>
+  <button onclick="createUser()">Skapa konto</button>
+</div>
+
+<!-- MEDBORGARE SKAPA KARAKTÄR -->
+<div class="card hidden" id="medborgare">
+  <h
